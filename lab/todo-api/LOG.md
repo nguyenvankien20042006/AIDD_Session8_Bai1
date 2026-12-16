@@ -35,10 +35,10 @@ Mỗi lượt agent nhắn một dòng. Cột 2 chép nguyên văn câu hỏi c�
 
 ## 3. Duyệt spec
 
-- Tên tệp spec: ...
-- `node check.mjs spec <tệp spec>` lần đầu (bản agent viết): ...
-- Điều đã sửa khi duyệt (nhờ agent sửa hay tự sửa tay, sửa gì): ...
-- `node check.mjs spec <tệp spec>` sau khi sửa: ...
+- Tên tệp spec: `docs/specs/task-search-filter.md`
+- `node check.mjs spec <tệp spec>` lần đầu (bản agent viết): Kết quả: 7/7 mục đạt (22 tiêu chí, đủ 7/7 loại trường hợp biên).
+- Điều đã sửa khi duyệt (nhờ agent sửa hay tự sửa tay, sửa gì): Tự sửa tay khi đối chiếu lại `requester-notes.md` và `data/tasks.json`: kiểm tra kỹ từng ID việc (`#1`..`#6`), bổ sung rõ quy tắc `due_date: null` bị loại ở tiêu chí 10–12, tách riêng tiêu chí giữ `GET /tasks` mặc định và `npm run check` (tiêu chí 21–22), ghi rõ ngoài phạm vi không tìm theo tên người phụ trách.
+- `node check.mjs spec <tệp spec>` sau khi sửa: Kết quả: 7/7 mục đạt (22 tiêu chí, 7/7 loại trường hợp biên).
 
 ## 4. Lập plan
 
