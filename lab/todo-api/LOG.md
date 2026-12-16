@@ -42,13 +42,13 @@ Mỗi lượt agent nhắn một dòng. Cột 2 chép nguyên văn câu hỏi c�
 
 ## 4. Lập plan
 
-- Tên tệp plan: ...
-- `node check.mjs plan <tệp plan>`: ...
-- Điều thấy khi đọc plan (task nào to, task nào thiếu lệnh kiểm, đã xử lý thế nào): ...
+- Tên tệp plan: `docs/plans/task-search-filter.md`
+- `node check.mjs plan <tệp plan>`: Kết quả: 7/7 mục đạt (4 task, độ phủ 20/20 tiêu chí của spec).
+- Điều thấy khi đọc plan (task nào to, task nào thiếu lệnh kiểm, đã xử lý thế nào): Đã đối chiếu cả 4 task: không task nào gộp cả tính năng; Task 2 tách riêng `src/utils/task-query.js` (tên thường nối gạch ngang theo `AGENTS.md`) trước khi nối vào `handleListTasks` ở Task 3; mỗi task đều có `Run:` và `Expected:` cụ thể, không có câu kiểm mơ hồ; tuân thủ dừng đọc diff ở cuối mỗi task và chưa viết code.
 
 ## 5. Số liệu
 
 | Phần | Lượt gửi cho agent | Lần từ chối xin quyền | Agent có sửa src/ hay test/ không |
 |---|---|---|---|
 | Brainstorm | 6 | 0 | Không |
-| Plan | ... | ... | ... |
+| Plan | 1 | 0 | Không |
